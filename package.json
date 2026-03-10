@@ -1,11 +1,11 @@
 {
-  "name": "@graph-tl/graph",
+  "name": "@iflow-mcp/Graph-tl-graph",
   "version": "0.2.20",
   "description": "Agent-native persistent task graph. MCP server for agent planning and execution across sessions.",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "graph": "dist/index.js"
+    "iflow-mcp-Graph-tl-graph": "dist/index.js"
   },
   "files": [
     "dist"
